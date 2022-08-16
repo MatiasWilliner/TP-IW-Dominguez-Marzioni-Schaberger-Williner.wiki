@@ -1,0 +1,140 @@
+# Entrega 1
+
+**Lavaderos Online**
+Se trata de un sitio web en el que se concentrará información acerca de los distintos lavaderos de autos y su disponibilidad, en un principio para la ciudad de Rafaela.
+La idea principal en la que se basa el proyecto es en que los usuarios interesados puedan encontrar de manera rápida y sencilla un lavadero que se adecúe a sus necesidades del momento y pueda decidir entre las diferentes opciones, como así también se espera lograr que los lavaderos de autos que publican su servicio lleguen a nuevos clientes y también facilitar a gente que lava vehículos de manera particular darse a conocer.
+
+De forma general, el sitio web tendrá funcionalidades diferenciadas entre las clases de usuario que se detallarán más adelante.
+Por un lado, nos encontraremos con los lavaderos, que podrán publicar información de su negocio (contacto, dirección, ubicación, etc), además de los turnos disponibles y precios. Estos usuarios tendrán que estar registrados y se le pedirá información extra respecto a la otra clase de usuario.
+Por otro lado, nos encontramos con los posibles clientes de los lavaderos, quienes no necesariamente tendrán que estar registrados en el sitio para poder acceder a la información de quienes prestan el servicio. Estos tendrán acceso a la mayoría de funcionalidades del sitio, pero estarán limitados en otras, como pueden ser dar _upvotes_ a los lavaderos y marcarlos como favoritos.
+
+La motivación de la idea e implementación del sitio surge de la situación en que nos podemos encontrar muchas veces de querer lavar nuestro vehículo de manera rápida, ya sea porque nos acordamos a último momento o porque tenemos poca disponibilidad horaria, y justamente se puede complicar el encontrar un lavadero con disponibilidad contactando uno por uno.
+
+**Análisis competitivo**
+
+Como alternativas online a este proyecto, podemos mencionar:
+
+Smart lavadero inteligente: sitio web de un lavadero para sacar turnos online. https://smartlavaderointelig.ahoramiturno.com/
+
+Ventajas:
+
+Tiene una sección con novedades
+Permite ver los turnos disponibles por día y horario
+Permite reservar el turno deseado
+
+Desventajas:
+
+Solo permite sacar turnos para una sola empresa
+Contiene una sección de preguntas incompleta
+Para el registro pide datos innecesarios para el caso
+
+Lavadero acqua: sitio web de un lavadero donde en el que se pueden pedir cotizaciones para las tareas de lavado del vehículo. https://lavadero-acqua-car-wash.negocio.site/ 
+
+Ventajas:
+
+Permite solicitar cotizaciones sin necesidad de registrarse
+Muestra reseñas de usuario
+Diseño simple
+
+Desventajas:
+
+Solo se puede pedir cotizaciones, no se pueden reservar turnos
+No brinda información sobre los horarios de los turnos
+Información y elementos de navegación mal distribuidos y confusos
+
+Páginas amarillas web: buscador de productos a donde los usuarios pueden recurrir para buscar empresas de diversos rubros. https://www.paginasamarillas.com.ar/ 
+
+Ventajas: 
+
+Se puede contactar con varios lavaderos
+El registro de una nueva empresa cuenta con la ayuda de un asesor digital
+No se requiere de ningún tipo de registro por parte de los clientes
+
+Desventajas: 
+
+No permite reservar turnos
+El sitio no esta dedicado únicamente a el rubro de lavaderos
+Se da poca información sobre los lavaderos
+
+Grupos de facebook de compra/venta: grupos de la red social mencionada en los que los usuarios pueden publicar sus servicios.
+
+Ventajas: 
+
+Permite contactar con diversos lavaderos
+Permite conocer existencia de nuevos lavaderos
+Permite conocer opiniones sobre las distintas opciones
+
+Desventajas:
+
+No permite ver turnos disponibles
+Puede ser que en el grupo se compartan cosas que no interesen
+Se depende de los servicios y las capacidades de Facebook
+
+Como alternativas offline, podemos mencionar:
+
+Páginas amarillas: guía donde se puedan encontrar los números de teléfono de los distintos lavaderos.
+
+Ventajas:
+	
+Permite contactar con varios lavaderos
+Permite conocer nuevos lavaderos
+Fácil uso para personas sin mucho conocimiento de computadoras
+
+Desventajas: 
+
+Se da poca información sobre cada lavadero
+No se proporciona información sobre los turnos disponibles
+Se requiere de una edición actualizada de dicha revista
+Puede tomar mucho tiempo encontrar lo buscado
+
+
+Identificación de usuarios
+
+Clases de usuarios:
+
+Usuario cliente: Viene al sitio a buscar un lavadero disponible de la ciudad. Le gusta llevarlo a un lugar de confianza así que mira las reseñas de otros usuarios, y le da upvote a los lavaderos que le brindaron buen servicio. Otra de las características que buscan algunos son precios, como así también los más cercanos o por tipo de vehículos que lavan. 
+
+Usuario que presta servicio: Viene a mostrar su negocio y tratar de llegar a más clientes. Actualiza la disponibilidad de su negocio e información para que los posibles clientes tengan la información al día. 
+
+Perfiles de usuarios:
+Pedro, 35 años. Ingeniero Químico.
+Tiene un auto del año 2021, que cuida mucho. Detesta tener el auto sucio.
+Por su trabajo es un hombre muy ocupado, por ello y por su gusto de andar en su auto impecable llega a nuestro sitio.
+No tiene tantos conocimientos en páginas web, pero frecuenta aplicaciones de celular para algunas tareas.
+
+Herminio, 66 años. Hombre de campo.
+Trabaja durante la semana en el campo ubicado en Susana. Los fines de semana viene con su esposa a pasear a la ciudad donde vive parte de su familia. 
+En esos días que viene a la ciudad encarga a su nieto de 20 años que saque un turno para que lave su camioneta 4X4. A través de este último llega Herminio a nuestro servicio. Herminio quisiera poder hacerlo solo.
+Nicolás, 29 años. Estudiante Ing. Informática  y empleado en sistemas.
+Nicolás tiene buenos conocimientos en uso de la informática.
+Cuenta con poco tiempo en la semana debido a su disponibilidad horaria. Por ello recurre a nuestro sitio para acceder a un turno y dejar su auto impecable para pasear los días libres.
+
+Juan, 23 años. Estudiante de turismo.
+Juan maneja muy bien los sitios Web y usa muchas aplicaciones de celulares.
+Tiene su Chevrolet Cruze regalo de sus padres pero a pesar de tener tiempo, no le gusta lavarlo. Por ello recurre al sitio de lavaderos para solicitar su turno.
+Le gusta salir los fines de semana con su auto bien limpio.
+
+Matias, 32 años. Tiene un lavadero desde hace 2 años.
+Puso el lavadero después de quedar sin trabajo. Tiene su galponcito en la periferia de la ciudad.
+Matías hace muy bien su trabajo pero no llega a muchos clientes. Por ello recurre a nuestro sitio para poder llegar a más lados de la ciudad y aumentar su clientela.
+
+Emiliano, 24 años. 
+Tiene su propio lavadero, todos los fines de semana sucede lo mismo, la mayoría de gente pasa al mismo horario a ver si se lo pueden lavar en el día. El problema es que su carga laboral es muy desproporcionada debido a que no posee una gestión que le permita balancear y administrar mejor los tiempos durante el día.
+
+
+
+
+Escenarios de uso
+
+Reservar turno para lavado de vehículo 
+
+Un usuario con auto quiere sacar un turno para lavar el vehículo. Para satisfacer su necesidad entra a nuestro sitio, ingresa a la sección “Consultar Lavaderos”, y posteriormente elige uno. Luego, selecciona la opción “turnos disponibles” y elige el deseado. Por último, si todo salió bien, recibirá por mail una confirmación del turno.
+
+Ofrecer servicio
+
+Un usuario que presta servicio quiere registrarse en nuestro sitio para ofrecer sus turnos  . Para satisfacer su necesidad entra a nuestro sitio, coloca los datos de su empresa y los horarios de los turnos.
+
+Consultar lavaderos
+
+Un usuario quiere consultar qué opciones tiene en sus cercanías. Para satisfacer su necesidad entra a nuestro sitio, ingresa a la sección “Consultar Lavaderos”, y busca por ubicación. Además puede acceder a los datos de contacto del lavadero y comunicarse con ellos en caso de que tenga alguna duda
+
