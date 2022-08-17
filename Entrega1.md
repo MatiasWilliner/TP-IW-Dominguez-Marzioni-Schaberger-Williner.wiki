@@ -1,6 +1,7 @@
 # Entrega 1
 
 **Lavaderos Online**
+
 Se trata de un sitio web en el que se concentrará información acerca de los distintos lavaderos de autos y su disponibilidad, en un principio para la ciudad de Rafaela.
 La idea principal en la que se basa el proyecto es en que los usuarios interesados puedan encontrar de manera rápida y sencilla un lavadero que se adecúe a sus necesidades del momento y pueda decidir entre las diferentes opciones, como así también se espera lograr que los lavaderos de autos que publican su servicio lleguen a nuevos clientes y también facilitar a gente que lava vehículos de manera particular darse a conocer.
 
@@ -109,7 +110,7 @@ _Matías, 32 años. Tiene un lavadero desde hace 2 años._
 Puso el lavadero después de quedar sin trabajo. Tiene su galponcito en la periferia de la ciudad.
 Matías hace muy bien su trabajo pero no llega a muchos clientes. Por ello recurre a nuestro sitio para poder llegar a más lados de la ciudad y aumentar su clientela.
 
-_Emiliano, 24 años. _
+_Emiliano, 24 años._
 Tiene su propio lavadero, todos los fines de semana sucede lo mismo, la mayoría de gente pasa al mismo horario a ver si se lo pueden lavar en el día. El problema es que su carga laboral es muy desproporcionada debido a que no posee una gestión que le permita balancear y administrar mejor los tiempos durante el día.
 
 ### Escenarios de uso
