@@ -13,7 +13,7 @@ _URL:_ [https://lavaderos-online.herokuapp.com/perfil/](https://lavaderos-online
 ![image](https://user-images.githubusercontent.com/88361208/186300270-6d3cd49e-2fc1-4846-b81a-9e7ca7fbfa5b.png)
 
 ### Aclaraciones diagrama de estados
-* **No registrado:** El usuario podrá ver la página principal, pero no podrá acceder a funcionalidades como creación de perfil
+* **No registrado:** El usuario podrá ver la página principal, pero no podrá acceder a funcionalidades como "Mi perfil"
 * **Parcialmente activo:** El usuario se encuentra parcialmente activo, pendiente de validar su cuenta mediante el correo, por lo que tendrá acceso a solo un grupo de funciones
 * **Activo:** El usuario se encuentra activo por completo por lo que podrá acceder a la totalidad de funciones
 * **Eliminado:** La cuenta de usuario ha sido eliminada por el administrador por algún incumplimiento del usuario. También puede ser dada de baja por el usuario
