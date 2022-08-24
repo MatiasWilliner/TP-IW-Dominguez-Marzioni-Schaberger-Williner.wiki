@@ -1,1 +1,0 @@
-Bienvenidos a la Wiki del proyecto Lavaderos-Online de la materia Ingeniería Web - UCSE DAR
