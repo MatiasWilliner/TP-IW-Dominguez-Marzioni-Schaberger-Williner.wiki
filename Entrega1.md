@@ -84,34 +84,36 @@ _Clases de usuarios:_
 
 **Usuario cliente**: Viene al sitio a buscar un lavadero disponible de la ciudad. Le gusta llevarlo a un lugar de confianza así que mira las reseñas de otros usuarios, y le da _upvote_ a los lavaderos que le brindaron buen servicio. Otra de las características que buscan algunos son precios, como así también los más cercanos o por tipo de vehículos que lavan. 
 
-**Usuario que presta servicio**: Viene a mostrar su negocio y tratar de llegar a más clientes. Actualiza la disponibilidad de su negocio e información para que los posibles clientes tengan la información al día. 
+**Usuario que presta servicio**: Viene a mostrar su negocio y tratar de llegar a más clientes. Actualiza la disponibilidad de su negocio e información para que los posibles clientes tengan la información al día.
+
+**Usuario Admin**: Viene a administrar las features de la página. A moderar y a mantener estable el sitio. Con su disposición podrá resolver y hacerse cargo de aspectos de la página que ésta de forma automatizada no puede resolver y a detectar mejoras del servicio que se presta. Administra las entidades claves del sitio como validaciones de usuarios. 
 
 ### Perfiles de usuarios:
 
 _Pedro, 35 años. Ingeniero Químico._
 Tiene un auto del año 2021, que cuida mucho. Detesta tener el auto sucio.
 Por su trabajo es un hombre muy ocupado, por ello y por su gusto de andar en su auto impecable llega a nuestro sitio.
-No tiene tantos conocimientos en páginas web, pero frecuenta aplicaciones de celular para algunas tareas.
+No tiene tantos conocimientos en páginas web, pero frecuenta aplicaciones de celular para algunas tareas. Accede al sitio desde su celular a travésde un navegador.
 
 _Herminio, 66 años. Hombre de campo._
 Trabaja durante la semana en el campo ubicado en Susana. Los fines de semana viene con su esposa a pasear a la ciudad donde vive parte de su familia. 
-En esos días que viene a la ciudad encarga a su nieto de 20 años que saque un turno para que lave su camioneta 4X4. A través de este último llega Herminio a nuestro servicio. Herminio quisiera poder hacerlo solo.
+En esos días que viene a la ciudad encarga a su nieto de 20 años que saque un turno para que lave su camioneta 4X4. A través de este último llega Herminio a nuestro servicio. Herminio quisiera poder hacerlo solo. Desea tener alguna forma simple de poder hacerlo con su smartphone.
 
 _Nicolás, 29 años. Estudiante Ing. Informática  y empleado en sistemas._
 Nicolás tiene buenos conocimientos en uso de la informática.
-Cuenta con poco tiempo en la semana debido a su disponibilidad horaria. Por ello recurre a nuestro sitio para acceder a un turno y dejar su auto impecable para pasear los días libres.
+Cuenta con poco tiempo en la semana debido a su disponibilidad horaria. Por ello recurre a nuestro sitio web desde su PC para acceder a un turno y dejar su auto impecable para pasear los días libres.
 
 _Juan, 23 años. Estudiante de turismo._
 Juan maneja muy bien los sitios Web y usa muchas aplicaciones de celulares.
-Tiene su Chevrolet Cruze regalo de sus padres pero a pesar de tener tiempo, no le gusta lavarlo. Por ello recurre al sitio de lavaderos para solicitar su turno.
+Tiene su Chevrolet Cruze regalo de sus padres pero a pesar de tener tiempo, no le gusta lavarlo. Por ello recurre al sitio de lavaderos para solicitar su turno desde su Mac.
 Le gusta salir los fines de semana con su auto bien limpio.
 
 _Matías, 32 años. Tiene un lavadero desde hace 2 años._
 Puso el lavadero después de quedar sin trabajo. Tiene su galponcito en la periferia de la ciudad.
-Matías hace muy bien su trabajo pero no llega a muchos clientes. Por ello recurre a nuestro sitio para poder llegar a más lados de la ciudad y aumentar su clientela.
+Matías hace muy bien su trabajo pero no llega a muchos clientes. Por ello recurre a nuestro sitio desde su PC de escritorio para poder llegar a más lados de la ciudad y aumentar su clientela.
 
 _Emiliano, 24 años._
-Tiene su propio lavadero, todos los fines de semana sucede lo mismo, la mayoría de gente pasa al mismo horario a ver si se lo pueden lavar en el día. El problema es que su carga laboral es muy desproporcionada debido a que no posee una gestión que le permita balancear y administrar mejor los tiempos durante el día.
+Tiene su propio lavadero, todos los fines de semana sucede lo mismo, la mayoría de gente pasa al mismo horario a ver si se lo pueden lavar en el día. El problema es que su carga laboral es muy desproporcionada debido a que no posee una gestión que le permita balancear y administrar mejor los tiempos durante el día. Emiliano utiliza su celular para poder poner su lavadero a disposición y poder gestionar los tiempos adecuadamente.
 
 ### Escenarios de uso
 
