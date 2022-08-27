@@ -115,14 +115,14 @@ Tiene su propio lavadero, todos los fines de semana sucede lo mismo, la mayoría
 
 ### Escenarios de uso
 
-**Reservar turno para lavado de vehículo**
+**Consultar disponibilidad en lavaderos**
 
-Un usuario con auto quiere sacar un turno para lavar el vehículo. Para satisfacer su necesidad entra a nuestro sitio, ingresa a la sección “Consultar Lavaderos”, y posteriormente elige uno. Luego, selecciona la opción “turnos disponibles” y elige el deseado. Por último, si todo salió bien, recibirá por mail una confirmación del turno.
+Un usuario con auto quiere obtener un turno para lavar el vehículo. Para satisfacer necesidad entra a nuestro sitio, ingresa a la sección “Consultar Lavaderos”, y posteriormente elige uno. Una vez hecha su elección accede a la ficha con información del lavadero y ve la información junto con el estado de ocupación del mismo en el día.
 
-**Ofrecer servicio**
+**Dar a conocer su negocio**
 
-Un usuario que presta servicio quiere registrarse en nuestro sitio para ofrecer sus turnos  . Para satisfacer su necesidad entra a nuestro sitio, coloca los datos de su empresa y los horarios de los turnos.
+Un usuario que presta servicio quiere dar a conocer su negocio en nuestra aplicación para obtener nuevos clientes. Por esto se va a registrar en el sitio para poder crear un perfil y cargar sus datos de contacto, el estado de ocupación en el día y otra información relacionada al negocio que considere importante. Para actualizar su estado de ocupación va a tener que dirigirse a su perfil y seleccionar actualizar estado.
 
-**Consultar lavaderos**
+**Informarse sobre lavaderos en la zona**
 
-Un usuario quiere consultar qué opciones tiene en sus cercanías. Para satisfacer su necesidad entra a nuestro sitio, ingresa a la sección “Consultar Lavaderos”, y busca por ubicación. Además puede acceder a los datos de contacto del lavadero y comunicarse con ellos en caso de que tenga alguna duda.
+Un usuario quiere consultar qué opciones tiene en sus cercanías al momento de lavar su auto. Para satisfacer su necesidad entra a nuestro sitio, ingresa a la sección “Consultar Lavaderos”, y realiza un filtrado para buscar por ubicación. Una vez aquí, selecciona un lavadero y de esa forma va a poder acceder al perfil del lavadero y, en consecuencia, a sus datos de contacto para comunicarse con el mismo en caso de que tenga alguna duda.
