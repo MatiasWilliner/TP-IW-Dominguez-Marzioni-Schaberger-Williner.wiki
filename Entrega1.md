@@ -51,7 +51,7 @@ Desventajas:
 * El sitio no esta dedicado únicamente a el rubro de lavaderos
 * Se da poca información sobre los lavaderos
 
-Grupos de facebook de compra/venta: grupos de la red social mencionada en los que los usuarios pueden publicar sus servicios.
+_Grupos de facebook de compra/venta_: grupos de la red social mencionada en los que los usuarios pueden publicar sus servicios.
 
 Ventajas: 
 * Permite contactar con diversos lavaderos
@@ -62,6 +62,18 @@ Desventajas:
 * No permite ver turnos disponibles
 * Puede ser que en el grupo se compartan cosas que no interesen
 * Se depende de los servicios y las capacidades de Facebook
+
+_Google - Google Maps_: Plataforma utilizada mundialmente para buscar lo que el usuario quiera, en este caso lavaderos disponibles por la zona.
+
+Ventajas:
+* Super conocida y utilizada
+* La mayoría de los celulares tienen integrada la plataforma
+* Fácil de acceder
+
+Desventajas
+* Una vez que se cargan los lavaderos pueden quedar desactualizados
+* Debido a lo anterior se puede ir hasta el lugar y perder el tiempo
+* Puede saturar de información al usuario
 
 _Como alternativas offline, podemos mencionar:_
 
@@ -77,6 +89,30 @@ Desventajas:
 * No se proporciona información sobre los turnos disponibles
 * Se requiere de una edición actualizada de dicha revista
 * Puede tomar mucho tiempo encontrar lo buscado
+
+_Boca a boca_: entre conocidos se puede recomendar lavaderos a los que fueron.
+
+Ventajas:
+* Te lo recomienda un conocido
+* Se puede tener una idea de la calidad del servicio por la experiencia del conocido
+* Si te lo recomiendan seguramente tenga buen servicio
+
+Desventajas:
+* No te dan las indicaciones del horario de trabajo o disponibilidad
+* Se tendría que buscar en internet el contacto
+* No te recomiendan todos los lavaderos posibles de la zona
+
+_Publicidad en diarios_: nos podemos encontrar pequeños espacios en los diarios para promocionar negocios, lavaderos en este caso, con un poco de información de este.
+
+Ventajas:
+* Muestra la información necesaria para el contacto
+* Resulta confiable que aparezca en el diario
+* Permite atraer nuevos clientes
+
+Desventajas:
+* Obviamente no muestra la disponibilidad del día
+* No permite ver todas las opciones de lavaderos de la ciudad
+* Puede tomar bastante tiempo encontrar la información
 
 ### Identificación de usuarios
 
