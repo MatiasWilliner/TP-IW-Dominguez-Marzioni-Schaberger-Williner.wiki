@@ -15,19 +15,19 @@ Aclaración
 
 ![image](https://user-images.githubusercontent.com/88361208/188645455-1e7cd863-6494-47b1-924e-dc99d4d04f8f.png)
 
-Aclaración
+Aclaración:
 El usuario no necesita tener una cuenta para visualizar los lavaderos
 
 ### Registrar un lavadero
 
 ![image](https://user-images.githubusercontent.com/88361208/188645528-dc7ae0c0-324f-4308-b760-a0b32f7b8384.png)
 
-Aclaración
+Aclaración:
 El usuario necesita una cuenta para registrar un lavadero. Solo puede haber un lavadero por cuenta
 
 ### Filtro de lavaderos
 
 ![image](https://user-images.githubusercontent.com/88361208/188645702-bf9c2fa6-f8bd-4f8f-83ad-5cfbfd52b2da.png)
 
-Aclaración
+Aclaración:
 Este gráfico muestra como filtrar al encontrarse en la página de muestra de lavaderos. Previamente se llega a esta página por los caminos indicados en los gráficos anteriores
