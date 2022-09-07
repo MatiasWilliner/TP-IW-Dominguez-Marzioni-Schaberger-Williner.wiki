@@ -20,7 +20,7 @@ El usuario no necesita tener una cuenta para visualizar los lavaderos
 
 ### Registrar un lavadero
 
-![image](https://user-images.githubusercontent.com/88361208/188645528-dc7ae0c0-324f-4308-b760-a0b32f7b8384.png)
+![image](https://user-images.githubusercontent.com/88361208/188774593-9f3d9569-7ee0-434d-868e-844af92f70c1.png)
 
 Aclaración:
 El usuario necesita una cuenta para registrar un lavadero. Solo puede haber un lavadero por cuenta
