@@ -1,4 +1,5 @@
 # Modelo de datos
+![image](https://user-images.githubusercontent.com/84474999/188775978-c8b92660-fc60-447e-a9cd-3d2d249b478f.png)
 
 # Flujo de estados de contenido principal del sitio
 
