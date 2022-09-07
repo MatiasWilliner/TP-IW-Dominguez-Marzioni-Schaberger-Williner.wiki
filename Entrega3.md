@@ -17,7 +17,7 @@ Aclaración
 
 Aclaraciones:
 * El usuario no necesita tener una cuenta para visualizar los lavaderos. 
-* Desde muestra de lavaderos se puede llegar a la página principal o volver a la página de muestra de lavaderos, pero por cuestiones relacionadas con el objetivo del diagrama no lo representamos
+* Desde perfil de lavadero se puede llegar a la página principal o volver a la página de muestra de lavaderos, pero por cuestiones relacionadas con el objetivo del diagrama no lo representamos
 
 ### Registrar un lavadero
 
