@@ -19,7 +19,7 @@ _URL:_ [https://lavaderos-online.herokuapp.com/perfil/](https://lavaderos-online
 
 ### Flujo de páginas de Usuario
 
-![image](https://user-images.githubusercontent.com/88361208/189185399-81747714-59e6-4858-b41e-c6dd4cf1ffdc.png)
+![image](https://user-images.githubusercontent.com/88361208/189189420-e996e4a1-aa74-455d-a5ba-f44c2c3598fb.png)
 
 ### Aclaraciones sobre el diagrama de páginas
 El usuario ingresa a la página y cuando quiere acceder a la misma presiona el botón “Ingresar”, para acceder al formulario de inicio de sesión, donde coloca sus credenciales y hace clic en “Iniciar sesión” para ingresar. Luego de esto, será llevado nuevamente a la página de inicio. En caso de que el usuario no posea una cuenta, podrá crearla presionando el botón “Registrar” para acceder al formulario de registro. Al registrarse debe validar el mail para poder activar su cuenta.
