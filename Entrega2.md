@@ -10,7 +10,7 @@ _URL:_ [https://lavaderos-online.herokuapp.com/perfil/](https://lavaderos-online
 
 ### Flujo de Estados Usuario
 
-![image](https://user-images.githubusercontent.com/88361208/189131756-406b20bc-e21b-4e2a-b411-f92bdfc1a74d.png)
+![image](https://user-images.githubusercontent.com/88361208/189184814-5a6b6c8f-7b13-42f2-a6d8-d862936b3f7d.png)
 
 ### Aclaraciones diagrama de estados
 * **Parcialmente activo:** El usuario se encuentra parcialmente activo, pendiente de validar su cuenta mediante el correo.
