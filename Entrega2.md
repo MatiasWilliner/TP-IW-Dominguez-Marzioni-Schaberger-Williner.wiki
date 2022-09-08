@@ -15,7 +15,7 @@ _URL:_ [https://lavaderos-online.herokuapp.com/perfil/](https://lavaderos-online
 ### Aclaraciones diagrama de estados
 * **Parcialmente activo:** El usuario se encuentra parcialmente activo, pendiente de validar su cuenta mediante el correo.
 * **Activo:** El usuario se encuentra activo por completo por lo que podrá acceder a la totalidad de funciones
-* **Eliminado:** La cuenta de usuario ha sido eliminada por el administrador por algún incumplimiento del usuario. También puede ser dada de baja por el usuario
+* **Eliminado:** La cuenta de usuario ha sido eliminada por el administrador.
 
 ### Flujo de páginas de Usuario
 
