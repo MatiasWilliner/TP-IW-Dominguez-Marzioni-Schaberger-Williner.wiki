@@ -3,18 +3,18 @@
 
 # Flujo de estados de contenido principal del sitio
 
-![image](https://user-images.githubusercontent.com/88361208/188648427-3463877c-7b2b-432a-95de-652a320ec650.png)
+![image](https://user-images.githubusercontent.com/88361208/194568808-b449e5d5-55bf-4790-aa81-4df3bb73239c.png)
 
 Aclaración
-* **Pendiente de validación:** Se completa el formulario de carga de lavadero y se verifica que los datos que se cargaron sean correctos antes de guardar
-* **Guardado:** Los datos de lavaderos se encuentran en la base de datos
+* **Activo:** Los datos de lavaderos se encuentran en la base de datos
+* **Inactivo:** Los datos del lavadero se encuentran en la base de datos pero no se muestran en el sitio web debido a que el administrador consideró que incumplen alguna regla y están pendientes de revisión
 * **Eliminado:** Los datos de lavaderos son eliminados por el usuario porque el lavadero cerró o por el administrador debido a que incumplió las reglas
 
 # Flujo de páginas de las funcionalidades agregadas
 
 ### Ver detalle de un lavadero
 
-![image](https://user-images.githubusercontent.com/88361208/188645455-1e7cd863-6494-47b1-924e-dc99d4d04f8f.png)
+![image](https://user-images.githubusercontent.com/88361208/194569672-575e6280-f891-4955-960f-414d9c604c87.png)
 
 Aclaraciones:
 * El usuario no necesita tener una cuenta para visualizar los lavaderos. 
@@ -22,7 +22,7 @@ Aclaraciones:
 
 ### Registrar un lavadero
 
-![image](https://user-images.githubusercontent.com/88361208/188774593-9f3d9569-7ee0-434d-868e-844af92f70c1.png)
+![image](https://user-images.githubusercontent.com/88361208/194570056-6756a5fe-f372-4aaf-bc6d-06ad96cd44cd.png)
 
 Aclaración:
 El usuario necesita una cuenta para registrar un lavadero. Solo puede haber un lavadero por cuenta
