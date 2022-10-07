@@ -3,7 +3,7 @@
 
 # Flujo de estados de contenido principal del sitio
 
-![image](https://user-images.githubusercontent.com/88361208/194568808-b449e5d5-55bf-4790-aa81-4df3bb73239c.png)
+![image](https://user-images.githubusercontent.com/88361208/194600796-060a5880-472a-4e0f-9338-0195d61433a2.png)
 
 Aclaración
 * **Activo:** Los datos de lavaderos se encuentran en la base de datos
